@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+*.log
+config.bat
+node_modules
